@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>コエノワ（仮称）｜ステマ規制対応「お客様の声」収集＆埋め込みサービス</title>
+<meta name="description" content="お客様の声の収集から自社サイトへの埋め込みまで。ステマ規制（景品表示法）に対応した、日本語特化の『お客様の声』サービス。先着10社限定で手作業モニター版を無料提供中。">
+<style>
+  :root{
+    --navy:#0a2d5a; --blue:#084aa0; --light:#e9f3fb; --yellow:#fad764;
+    --ink:#1c2733; --muted:#5a6a7a; --line:#d7e3ef; --white:#fff;
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  body{font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP",sans-serif; color:var(--ink); line-height:1.8; background:var(--white);}
+  .wrap{max-width:880px; margin:0 auto; padding:0 20px;}
+  header{background:var(--navy); color:var(--white); padding:64px 0 56px; text-align:center;}
+  .badge{display:inline-block; background:var(--yellow); color:var(--navy); font-weight:700; border-radius:999px; padding:6px 22px; font-size:14px; margin-bottom:26px;}
+  h1{font-size:clamp(26px,5.4vw,42px); line-height:1.45; font-weight:800; margin-bottom:20px;}
+  header p.sub{font-size:clamp(15px,2.6vw,18px); color:#cfe2f5; margin-bottom:34px;}
+  .cta{display:inline-block; background:var(--yellow); color:var(--navy); font-weight:800; font-size:17px; text-decoration:none; border-radius:999px; padding:16px 42px;}
+  .cta:hover{opacity:.9;}
+  .cta-note{margin-top:14px; font-size:13px; color:#9db9d6;}
+  section{padding:56px 0;}
+  section.alt{background:var(--light);}
+  h2{font-size:clamp(21px,4vw,28px); color:var(--navy); text-align:center; margin-bottom:32px; line-height:1.5;}
+  ul.pains{list-style:none; max-width:680px; margin:0 auto;}
+  ul.pains li{background:var(--white); border:1px solid var(--line); border-radius:12px; padding:16px 20px; margin-bottom:12px; font-size:15.5px;}
+  .grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:16px;}
+  .card{background:var(--white); border:1px solid var(--line); border-radius:14px; padding:24px 22px;}
+  .card h3{color:var(--blue); font-size:17px; margin-bottom:8px;}
+  .card p{font-size:14.5px; color:var(--ink);}
+  .monitor{background:var(--navy); color:var(--white); border-radius:16px; padding:36px 30px; text-align:center;}
+  .monitor h2{color:var(--white); margin-bottom:16px;}
+  .monitor p{color:#cfe2f5; font-size:15.5px; margin-bottom:26px;}
+  table.price{width:100%; border-collapse:collapse; font-size:14.5px; background:var(--white);}
+  table.price th, table.price td{border:1px solid var(--line); padding:12px 14px; text-align:left; vertical-align:top;}
+  table.price th{background:var(--light); color:var(--navy); white-space:nowrap;}
+  .price-scroll{overflow-x:auto;}
+  details{border:1px solid var(--line); border-radius:12px; padding:16px 20px; margin-bottom:12px; background:var(--white);}
+  summary{font-weight:700; color:var(--navy); cursor:pointer; font-size:15.5px;}
+  details p{margin-top:10px; font-size:14.5px;}
+  .final{text-align:center;}
+  footer{background:var(--navy); color:#9db9d6; text-align:center; padding:28px 0; font-size:13px;}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <span class="badge">開発中サービス｜モニター募集中</span>
+    <h1>お客様の声、集めるのも載せるのも、<br>もう手作業じゃなくていい。</h1>
+    <p class="sub">ステマ規制に対応した「お客様の声」収集＆埋め込みサービス。<br>コード1行を貼るだけで、あなたのサイトに“声のギャラリー”が並びます。</p>
+    <!-- TODO: href を申込用 Google フォームの URL に差し替える -->
+    <a class="cta" href="https://docs.google.com/forms/d/e/1FAIpQLSdjYMMG_RtPv5LO92cjUtrtNV5F_Xsj3ilKhn_6fAtGRUg30A/viewform" target="_blank" rel="noopener">先着10社・無料モニターに申し込む</a>
+    <p class="cta-note">手作業で作るモニター版を、先着10社に無料でお渡しします</p>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <h2>こんな状態になっていませんか</h2>
+    <ul class="pains">
+      <li>お客様の声が Googleフォームや LINE にバラバラに届いて、サイトに載せるのは後回しになっている</li>
+      <li>良い口コミをもらっても、スクリーンショットを貼るだけになっている</li>
+      <li>「レビューを書いてくれたら割引します」が、ステマ規制に触れないか不安</li>
+      <li>海外のレビュー収集ツールは英語画面・ドル決済で、導入を諦めた</li>
+    </ul>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <h2>このサービスでできること</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>1. 集める</h3>
+        <p>スマホで1分、3つの質問に答えるだけの収集フォーム。匿名・イニシャル可で、顔出しは不要です。</p>
+      </div>
+      <div class="card">
+        <h3>2. 載せる</h3>
+        <p>コード1行で自社サイトに埋め込み（Wall of Love 形式）。デザインはサイトに合わせて調整できます。</p>
+      </div>
+      <div class="card">
+        <h3>3. 守る</h3>
+        <p>特典・割引と引き換えの声には「PR／特典提供による感想」表示を自動付与。同意日時と条件をログ保存し、ステマ規制（景品表示法）の証跡を残します。</p>
+      </div>
+      <div class="card">
+        <h3>4. 払いやすい</h3>
+        <p>円建て決済。適格請求書（インボイス）対応の領収書を自動発行します。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="monitor">
+      <h2>モニター版について（今回の募集）</h2>
+      <p>製品版の前に、手作業で同じ成果物を作ってお渡しします。<br>
+      既存の口コミ・アンケート結果を送っていただくか、収集フォームをお渡しします。<br>
+      48時間以内に「埋め込み用HTML＋ステマ表記チェック結果」を納品。モニター期間中は無料です。</p>
+      <!-- TODO: href を申込用 Google フォームの URL に差し替える -->
+      <a class="cta" href="https://docs.google.com/forms/d/e/1FAIpQLSdjYMMG_RtPv5LO92cjUtrtNV5F_Xsj3ilKhn_6fAtGRUg30A/viewform" target="_blank" rel="noopener">モニターに申し込む（先着10社）</a>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <h2>料金（製品版の予定）</h2>
+    <div class="price-scroll">
+    <table class="price">
+      <tr><th>プラン</th><th>価格</th><th>内容</th></tr>
+      <tr><td>フリー</td><td>0円</td><td>収集10件まで／ウィジェット1種／サービスロゴ表示</td></tr>
+      <tr><td>スタンダード</td><td>月1,980円（年払い19,800円）</td><td>収集無制限／ロゴ非表示／ステマ同意ログ・自動PR表示／インボイス領収書</td></tr>
+      <tr><td>ビジネス</td><td>月4,980円（年払い49,800円）</td><td>複数ブランド5サイトまで／AI要約・キャッチコピー生成／NG表現アラート／CSV監査出力</td></tr>
+    </table>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>よくある質問</h2>
+    <details>
+      <summary>お客様に、声を書いてもらうよう頼んでも大丈夫？</summary>
+      <p>依頼自体は問題ありません。問題になるのは「特典と引き換えに書いてもらった声を、広告だと分からない形で載せる」ことです。本サービスは特典の有無を最初に確認し、必要な表示を自動で付けます。</p>
+    </details>
+    <details>
+      <summary>星5つを条件に割引するのは？</summary>
+      <p>それは景品表示法のステマ規制で実際に措置命令が出た型です（2024年6月、医療法人の事例）。本サービスではこの集め方自体をおすすめしません。</p>
+    </details>
+    <details>
+      <summary>顔出しや実名を嫌がるお客様が多いのですが</summary>
+      <p>イニシャル＋年代・職業だけでも掲載できます。日本の利用実態に合わせて、動画ではなくテキスト中心に設計しています。</p>
+    </details>
+    <details>
+      <summary>他社サイトの口コミを自動で取り込めますか？</summary>
+      <p>規約違反になる自動取得は行いません。お客様ご本人から、掲載許諾を取った声だけを扱います。</p>
+    </details>
+  </div>
+</section>
+
+<section class="alt final">
+  <div class="wrap">
+    <h2>まずは手作業モニターで、<br>「声が集まって、載る」体験を。</h2>
+    <!-- TODO: href を申込用 Google フォームの URL に差し替える -->
+    <a class="cta" href="https://docs.google.com/forms/d/e/1FAIpQLSdjYMMG_RtPv5LO92cjUtrtNV5F_Xsj3ilKhn_6fAtGRUg30A/viewform" target="_blank" rel="noopener" style="background:var(--navy); color:#fff;">先着10社・無料モニターに申し込む</a>
+    <p style="margin-top:14px; font-size:13px; color:var(--muted);">埋まり次第、予告なく締め切ります</p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">コエノワ（仮称）｜ステマ規制対応「お客様の声」収集＆埋め込みサービス（開発中）</div>
+</footer>
+
+</body>
+</html>
